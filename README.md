@@ -1,6 +1,6 @@
 # SE3-AUV
 
-**SE(3)-Intrinsic Model Predictive Control and Disturbance Observer for AUV 6-DoF Pose Tracking**
+**SE(3) Model Predictive Control with a Geometric Disturbance Observer for AUV Full-Pose Tracking**
 
 ![status](https://img.shields.io/badge/status-under%20review-yellow)
 ![code](https://img.shields.io/badge/code-coming%20soon-lightgrey)
