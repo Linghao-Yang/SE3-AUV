@@ -56,7 +56,7 @@ Experiment configurations will be selected through files under `configs/`; entry
 
 Linghao Yang (corresponding author)
 
-Email: linghao_yangneu@163.com
+Email: linghaoyangneu@163.com
 
 GitHub: [@Linghao-Yang](https://github.com/Linghao-Yang)
 
